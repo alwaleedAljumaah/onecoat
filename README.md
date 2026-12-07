@@ -98,6 +98,12 @@ OneCoat was a team effort over one competition day. My parts were:
 
 My teammates co-designed the garment, led the opening and the technical sections of the pitch, and shaped the dignity framing: *survival is the threshold, dignity is the standard*. The models were developed with Claude (Anthropic) as an AI assistant. The Python files here are ports of the competition-day JavaScript, and the tests check that the ports reproduce the pitched numbers.
 
+## Project history
+
+Designed on November 15, 2026, at the EWB uOttawa Design Competition. That day the models ran as JavaScript on our
+interactive evidence page. In December 2026 I ported them to Python, added tests and published this repository, so
+commit dates show when it was published.
+
 ## Repository layout
 
 ```
